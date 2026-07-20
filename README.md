@@ -1,7 +1,5 @@
 # Hi 👋 I'm Alireza
 
-![Profile Views](https://komarev.com/ghpvc/?username=ItzOverLight\&style=for-the-badge)
-
 ## 👨‍💻 About Me
 
 * 💻 Java Developer
@@ -37,16 +35,6 @@ I build software, develop Minecraft systems, and explore Artificial Intelligence
 * 🧠 AI-powered systems
 * ⛏️ Minecraft plugins and server tools
 * 🐍 Python automation and ML experiments
-
----
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ItzOverLight\&show_icons=true\&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ItzOverLight\&layout=compact\&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ItzOverLight\&theme=tokyonight)
 
 ---
 

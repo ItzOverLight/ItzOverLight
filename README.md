@@ -31,7 +31,9 @@ I build software, develop Minecraft systems, and explore Artificial Intelligence
 * 🧠 AI-powered systems
 * ⛏️ Minecraft plugins and server tools
 * 🐍 Python automation and ML experiments
-  
+
+---
+
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ItzOverLight&show_icons=true&theme=tokyonight)
 
 ---

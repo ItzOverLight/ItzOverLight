@@ -9,8 +9,6 @@
 
 I build software, develop Minecraft systems, and explore Artificial Intelligence & Machine Learning.
 
----
-
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -28,24 +26,13 @@ I build software, develop Minecraft systems, and explore Artificial Intelligence
 ![Spigot](https://img.shields.io/badge/Spigot-ED8106?style=for-the-badge\&logo=minecraft\&logoColor=white)
 ![Paper](https://img.shields.io/badge/PaperMC-FFFFFF?style=for-the-badge\&logo=minecraft\&logoColor=black)
 
----
-
 ## 🚀 Current Projects
 
 * 🧠 AI-powered systems
 * ⛏️ Minecraft plugins and server tools
 * 🐍 Python automation and ML experiments
-
----
-## 📊 GitHub Stats 
-
+  
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=ItzOverLight&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-streak-stats.herokuapp.com/api/top-langs/?username=ItzOverLight&layout=compact&theme=tokyonight) 
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ItzOverLight&theme=tokyonight)
-
-![GitHub Trophy](https://github-profile-trophy.vercel.app/?username=ItzOverLight&theme=tokyonight)
 
 ---
 

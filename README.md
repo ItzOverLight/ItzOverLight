@@ -32,7 +32,7 @@ I build software, develop Minecraft systems, and explore Artificial Intelligence
 * ⛏️ Minecraft plugins and server tools
 * 🐍 Python automation and ML experiments
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=ItzOverLight&theme=gruvbox)
+![GitHub Stats Card]([https://ghstats.dev/api/card?username=ItzOverLight&theme=gruvbox](https://gh-readme-profile.vercel.app/api?username=ItzOverLight&theme=dark))
 
 ---
 
